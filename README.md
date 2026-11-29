@@ -40,9 +40,9 @@ changing the variables dl, dr, db to simulate sensor distances (cm).
 | Warning | 0x09 |
 | Danger | 0x1C |
 
-![Safe](images/safe.jpg)
-![Warning](images/warning.jpg)
-![Danger](images/danger.jpg)
+![Safe](images/safe.jpeg)
+![Warning](images/warning.jpeg)
+![Danger](images/danger.jpeg)
 
 ## Possible loophole
 Ultrasonic sensors have a narrow beam and limited range, so soft or
